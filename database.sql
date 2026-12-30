@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS donor_lab;
+
+USE donor_lab;
+
+CREATE TABLE IF NOT EXISTS donors (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    blood_group VARCHAR(5) NOT NULL,
+    phone VARCHAR(11) NOT NULL,
+    city VARCHAR(80) NOT NULL,
+    last_donation DATE NOT NULL
+);
